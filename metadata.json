@@ -1,0 +1,6 @@
+{
+  "name": "Threadline Core — NestJS DDD Reddit Backend",
+  "description": "Modular monolith Reddit-clone backend in NestJS, TypeScript, and PostgreSQL with Domain-Driven Design, enterprise Auth module, and centralized RFC 7807 error handling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
